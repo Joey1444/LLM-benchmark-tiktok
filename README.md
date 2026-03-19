@@ -17,7 +17,8 @@ Datawhale社区推出的**系统性智能体实战教程**，聚焦“AI原生Ag
 | 社区补充资源        | Agent面试题总结、技能对比解读                | ⭐⭐⭐⭐⭐          |
 
 ### 官方链接
-https://github.com/datawhalechina/hello-agents?tab=readme-ov-file
+[Hello-Agents 项目主页](https://github.com/datawhalechina/hello-agents?tab=readme-ov-file)
+
 
 ## 二、面试核心备考：LLM & VLM & Agent 面试问答全解 📝
 ### 资料定位
@@ -37,7 +38,8 @@ https://github.com/datawhalechina/hello-agents?tab=readme-ov-file
 - 开放拓展性：7-8章节为半开放题目，支持结合字节业务场景（如Agent安全评测）补充作答。
 
 ### 官方链接
-https://github.com/datawhalechina/hello-agents/blob/main/Extra-Chapter/Extra01-%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.md
+[LLM & VLM & Agent 面试问答全解](https://github.com/datawhalechina/hello-agents/blob/main/Extra-Chapter/Extra01-%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.md)
+
 
 ## 三、LLM评测工具汇总：GitHub热门项目精选 🔧
 | 项目名          | Star数  | 核心特点                                  | 适用场景                          |
@@ -52,7 +54,8 @@ https://github.com/datawhalechina/hello-agents/blob/main/Extra-Chapter/Extra01-%
 | chinese-llm-benchmark（ReLE）| 5.4k | 300+模型排行榜、200万+缺陷库          | 中文Agent缺陷检测、性能对比        |
 
 ### 官方链接
-https://github.com/jeinlee1991/chinese-llm-benchmark/blob/main/GitHub%E7%83%AD%E9%97%A8%E8%AF%84%E6%B5%8Brepo.md
+[GitHub热门LLM评测项目top50](https://github.com/jeinlee1991/chinese-llm-benchmark/blob/main/GitHub%E7%83%AD%E9%97%A8%E8%AF%84%E6%B5%8Brepo.md)
+
 
 ## 四、国内重点评测项目：深度适配字节场景 🇨🇳
 ### 1. 司南（OpenCompass）
@@ -62,7 +65,7 @@ https://github.com/jeinlee1991/chinese-llm-benchmark/blob/main/GitHub%E7%83%AD%E
 - 字节适配：支持多模态Agent评估、复杂推理任务评测，贴合字节技术栈需求。
 
 #### 官方链接
-https://github.com/open-compass/opencompass
+[司南（OpenCompass）](https://github.com/open-compass/opencompass)
 
 ### 2. ReLE中文大模型评测
 #### 核心优势
@@ -71,7 +74,8 @@ https://github.com/open-compass/opencompass
 - 实战价值：提供详细的缺陷分析报告，助力掌握Agent评测的核心痛点与方法。
 
 #### 官方链接
-https://github.com/jeinlee1991/chinese-llm-benchmark
+[ReLE中文大模型评测](https://github.com/jeinlee1991/chinese-llm-benchmark)
+
 
 ## 五、岗位适配备战建议 📌
 1. 阶段学习：先通学《从零开始构建智能体》的“Agent核心架构”“性能评估”章节，建立技术全景认知；
